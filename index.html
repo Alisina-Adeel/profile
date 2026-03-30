@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact page</title>
+
+  <link rel="shortcut icon" href="/assets/favicon.ico" type="image/x-icon" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      color: white;
+      background: linear-gradient(to right, #30cfd0, #330867);
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+    }
+
+    header, main {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    figure {
+      overflow: hidden;
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      margin: 0;
+    }
+
+    figure img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    h1 {
+      margin: 10px 0 0 0;
+      font-size: 24px;
+    }
+
+    h2 {
+      font-size: 18px;
+      margin: 0;
+      font-weight: 400;
+    }
+
+    .email-box {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      align-items: center;
+      margin-top: 15px;
+      text-align: center;
+    }
+
+    .email-box p {
+      font-size: 14px;
+      max-width: 250px;
+      opacity: 0.9;
+    }
+
+    input {
+      width: 230px;
+      height: 42px;
+      border-radius: 8px;
+      border: none;
+      padding: 0 10px;
+      font-family: "Poppins", sans-serif;
+    }
+
+    button {
+      font-family: "Poppins", sans-serif;
+      font-weight: 500;
+      font-size: 16px;
+      width: 230px;
+      height: 45px;
+      background-color: #ffffff;
+      color: #333;
+      border: none;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      cursor: pointer;
+      background-color: transparent;
+      border: 1px solid white;
+      color: white;
+    }
+
+    footer {
+      position: absolute;
+      bottom: 10px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <figure>
+      <img src="profile.jpeg" alt="Alisina Adeel" />
+    </figure>
+    <h1>Alisina Adeel</h1>
+    <h2>Front End Developer</h2>
+  </header>
+
+  <main>
+    <div class="email-box">
+      <p>📄 Enter your email below to receive my resume instantly</p>
+      
+      <input 
+        type="email" 
+        id="email" 
+        placeholder="Enter your email address" 
+        required 
+      />
+      
+      <button onclick="requestResume()">📩 Send Me the Resume</button>
+    </div>
+
+    <a href="www.linkedin.com/in/
+alisina-adeel">
+      <button>🤝 LinkedIn</button>
+    </a>
+
+    <a href="https://github.com/alisina-adeel">
+      <button>👾 Github</button>
+    </a>
+  </main>
+
+  <footer>
+    <p>&copy; Alisina Adeel 2026</p>
+  </footer>
+
+  <script>
+    function requestResume() {
+      const email = document.getElementById("email").value;
+
+      if (!email) {
+        alert("Please enter your email to receive the resume.");
+        return;
+      }
+
+      alert("✅ Thank you! Please check your email app to complete the request.");
+
+      window.location.href = `mailto:alisinaadeel@icloud.com?subject=Resume Request&body=Hello, I would like to receive your resume. My email is: ${email}`;
+    }
+  </script>
+
+</body>
+</html>
